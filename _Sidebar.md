@@ -16,6 +16,6 @@
 
 ## Further Development
 
-* [Hardware improvement]
-* [Software improvement]
+* [Hardware improvement](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Hardware-improvement)
+* [Software improvement](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Software-improvement)
 

@@ -2,6 +2,8 @@
 
 * [Home](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki)
 
+* [Team member](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Team-member)
+
 ## Project Guidance
 
 * [Development Background](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Development-Background)

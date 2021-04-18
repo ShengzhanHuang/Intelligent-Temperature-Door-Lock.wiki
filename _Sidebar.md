@@ -14,7 +14,7 @@
     * [User table](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Database#user-table)
     * [Data table](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Database#data-table)
 
-* [Demo video]
+* [Demo video](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Demo-video)
 
 ## Further Development
 

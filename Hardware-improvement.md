@@ -1,0 +1,3 @@
+In terms of hardware, what we mainly use now is the camera and infrared temperature sensor to obtain information, and the display screen to output information.
+
+The camera is used to take pictures. In the future, face recognition technology can be used to obtain user access videos instead of just taking a picture of the user. Moreover, the application scenario we currently envision is not in a place with a large number of people. In the future, if necessary, multiple infrared temperature sensors can be used to obtain a more accurate temperature.

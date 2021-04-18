@@ -7,8 +7,8 @@
 * [Development Background](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Development-Background)
     
 * [Requirement Analysis](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Requirement-analysis)
-    * [Hardware](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Project-Requirement-analysis#hardware)
-    * [Software](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Project-Requirement-analysis#software)
+    * [Hardware](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Requirement-analysis#hardware)
+    * [Software](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Requirement-analysis#software)
 
 * [Database](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Database)
     * [User table](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Database#user-table)

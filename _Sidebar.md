@@ -1,0 +1,16 @@
+## Getting Started
+
+* [Home](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki)
+
+## Project Guidance
+
+* [Development Background](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Project-Development-Background)
+    
+* [Requirement Analysis](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Project-Requirement-analysis)
+    * [Hardware](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Project-Requirement-analysis#hardware)
+    * [Software](https://github.com/ShengzhanHuang/Intelligent-Temperature-Door-Lock/wiki/Project-Requirement-analysis#software)
+
+* [Database]
+    * [User table]
+    * [Data table]
+
